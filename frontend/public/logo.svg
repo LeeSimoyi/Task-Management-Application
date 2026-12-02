@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="TaskFlow">
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="#2563EB"/>
+  <path d="M18 33l9 9 19-21" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="74" y="43" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#0F172A">Task<tspan fill="#2563EB">Flow</tspan></text>
+</svg>
